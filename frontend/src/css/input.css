@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "./variables.css";
+@import "./components.css";
+@import "./main.css";
+@import "./pages/employees.css";
+@import "./pages/teachers.css";
+@import "./pages/children.css";
+@import "./pages/classes.css";
+@import "./pages/profile.css";
+
+@source "../index.html";
+@source "../pages";
+@source "../js";

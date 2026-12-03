@@ -1,0 +1,37 @@
+:root {
+  font-size: 17px;
+  font-family: 'Cairo', Tahoma, sans-serif;
+  color: #1c2a2b;
+  background: #f5f8f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --primary: #0d5c58;
+  --primary-dark: #083e3b;
+  --primary-soft: #e6f4f3;
+  --accent: #ea742d;
+  --ink: #1c2a2b;
+  --muted: #788584;
+  --line: #e8eeec;
+  --surface: #fff;
+  --canvas: #f5f8f7;
+  --shadow: 0 10px 30px rgb(26 58 54 / 4%);
+}
+
+:root.dark {
+  color-scheme: dark;
+  --ink: #e9f0ef;
+  --muted: #9eadaa;
+  --line: #263548;
+  --surface: #16202c;
+  --canvas: #0b1118;
+  --primary-soft: #173c3a;
+  --shadow: 0 10px 30px rgb(0 0 0 / 12%);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: var(--canvas); }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--canvas); color: var(--ink); }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+.ui-icon { display: inline-block; width: 1em; height: 1em; flex: 0 0 auto; overflow: visible; vertical-align: middle; }

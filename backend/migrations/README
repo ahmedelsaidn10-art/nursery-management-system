@@ -1,0 +1,6 @@
+Flask-Migrate / Alembic migration environment.
+
+Apply the reviewed revisions from the backend directory with:
+    flask --app index db upgrade
+
+Migration commands require the TiDB connection variables in .env.
